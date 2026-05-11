@@ -1,0 +1,5 @@
+Test metrics
+MAE: 0.969682
+RMSE: 3.717886
+R2: 0.083685
+Within1Acc: 0.951220
